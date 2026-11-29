@@ -398,6 +398,7 @@ main { overflow: clip; }
 .plan.best { border: 2px solid var(--accent-2); box-shadow: var(--glow); }
 .plan .tag { position: absolute; top: -13px; left: 22px; padding: 4px 11px; border-radius: 999px; color: #fff; font-size: 12.5px; font-weight: 700;
   background: var(--glitter) 0 0 / 120px 120px, var(--violet); }
+.plans-note { margin-top: 18px; text-align: center; color: var(--muted); font-size: 15px; }
 .pass { margin-top: 20px; padding: 28px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .pass h3 { margin-top: 10px; }
 .pass p { max-width: 46em; }
